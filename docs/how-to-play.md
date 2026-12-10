@@ -14,8 +14,8 @@ The mercury starts in the outer ring, at the spot with the longest way round to 
 |---|---|
 | **Roll the mercury** | Tip the phone the way you want it to roll, just like holding the real puzzle in your hand. |
 | **Look round the maze** | Drag the maze with one finger, and pinch with two to zoom in or out. Tap **Re-centre** to go back to the usual view. |
-| **Open the menu** | Tap the button with three lines, top left. The game waits while the menu is open. |
-| **Fix a drifting puzzle** | If the mercury creeps along when you're holding still, choose **Set level here** in the menu: the way you're holding the phone now becomes level. |
+| **Open the menu** | Tap the button with three lines: top left when the phone is upright, top right when it's sideways. The game waits while the menu is open. |
+| **Fix a drifting puzzle** | If the mercury creeps along when you're holding still, choose **Set level here** in the menu: the way you're holding the phone now becomes level, and stays level until you set it again. |
 | **See all of a big maze** | In the bigger mazes the view follows the mercury, zooming out as the drops spread. Choose **Whole maze** in the menu to see all of it, and **Follow the mercury** to go back. |
 
 ?> Mercury is heavy and a little sticky: it's slow to get going, then picks up speed. A small tilt won't move it; tip a bit more and it will.
@@ -36,8 +36,10 @@ You can choose how easily it splits in **Settings → Mercury**: **Rarely** (onl
 
 **Settings → Controls → Level is** tells the game which way of holding the phone counts as level, so the mercury stays still:
 
-- **As held:** however you're holding the phone when a level starts counts as level. Good for playing sitting up or in bed, with the phone tipped towards you.
+- **As held:** however you're holding the phone when you start your first game counts as level, and it stays that way from level to level. Good for playing sitting up or in bed, with the phone tipped towards you.
 - **Flat:** the phone lying flat, face up, is level, like the real puzzle on a table.
+
+You can play upright or sideways, holding the phone in both hands: the game turns with it, and tipping the phone away from you always rolls the mercury up the screen.
 
 **Tilt sensitivity** sets how far you need to tip: **Gentle** needs a bigger tilt (easier to be careful), **Quick** needs only a little.
 

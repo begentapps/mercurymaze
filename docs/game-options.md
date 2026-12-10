@@ -39,7 +39,7 @@ Open **Settings** from the menu, in a maze or on the level list. Settings opens 
 | Setting | Choices |
 |---|---|
 | Tilt sensitivity | Gentle, **Normal**, Quick |
-| Level is | **As held** (however you hold the phone when a level starts) or Flat (lying face up). See [Holding the phone](how-to-play.md#holding-the-phone). |
+| Level is | **As held** (however you hold the phone when you start your first game; it stays from level to level) or Flat (lying face up). See [Holding the phone](how-to-play.md#holding-the-phone). |
 | Vibration | Off, **Light**, Strong: short taps when the mercury knocks a wall, splits, joins and gets home |
 | Sound | On or off |
 
@@ -47,13 +47,13 @@ The mercury itself is silent, as liquid metal should be. You'll hear a plink whe
 
 ## The menu
 
-The button with three lines, top left, opens the menu. The game waits while it's open.
+The button with three lines (top left upright, top right sideways) opens the menu. The game waits while it's open.
 
 | In a maze | |
 |---|---|
 | Resume | Back to the maze |
 | Restart | Start this maze again |
-| Set level here | The way you're holding the phone now becomes level |
+| Set level here | The way you're holding the phone now becomes level, until you set it again |
 | Re-centre | Back to the usual view, after dragging or zooming |
 | Whole maze / Follow the mercury | In the bigger mazes: see all of it, or follow the drops again |
 | Settings, Stats, Help | |
