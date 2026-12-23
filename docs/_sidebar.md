@@ -3,3 +3,4 @@
 - [Game options](game-options.md)
 - [Screenshots](screenshots.md)
 - [Privacy policy](PRIVACY.md)
+- [More games](https://begentapps.github.io/ ':target=_self')
